@@ -1,0 +1,16 @@
+# OPTIONAL: run MySQL in Docker instead of installing it.
+#   docker compose up -d
+# Then keep the default DB settings (root / root) in backend/src/main/resources/application.properties
+services:
+  mysql:
+    image: mysql:8.0
+    container_name: property-mysql
+    environment:
+      MYSQL_ROOT_PASSWORD: root
+      MYSQL_DATABASE: property_db
+    ports:
+      - "3306:3306"
+    volumes:
+      - mysql_data:/var/lib/mysql
+volumes:
+  mysql_data:
