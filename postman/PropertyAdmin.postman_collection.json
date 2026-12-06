@@ -1,0 +1,468 @@
+{
+  "info": {
+    "name": "Property Admin API",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "properties",
+      "item": [
+        {
+          "name": "GET all properties",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "http://localhost:8080/api/properties"
+            }
+          }
+        },
+        {
+          "name": "GET properties by id",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "http://localhost:8080/api/properties/1"
+            }
+          }
+        },
+        {
+          "name": "POST create (properties)",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "http://localhost:8080/api/properties"
+            },
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"propertyCode\": \"PR-100\",\n  \"propertyName\": \"Sunrise Towers\",\n  \"propertyType\": \"Apartment\",\n  \"address\": \"1 Main Road\",\n  \"city\": \"Bengaluru\",\n  \"managerName\": \"Sam Thomas\",\n  \"active\": true\n}"
+            }
+          }
+        },
+        {
+          "name": "PUT update (properties)",
+          "request": {
+            "method": "PUT",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "http://localhost:8080/api/properties/1"
+            },
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"propertyCode\": \"PR-100\",\n  \"propertyName\": \"Sunrise Towers\",\n  \"propertyType\": \"Apartment\",\n  \"address\": \"1 Main Road\",\n  \"city\": \"Bengaluru\",\n  \"managerName\": \"Sam Thomas\",\n  \"active\": true\n}"
+            }
+          }
+        },
+        {
+          "name": "DELETE (properties)",
+          "request": {
+            "method": "DELETE",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "http://localhost:8080/api/properties/1"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "units",
+      "item": [
+        {
+          "name": "GET all units",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "http://localhost:8080/api/units"
+            }
+          }
+        },
+        {
+          "name": "GET units by id",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "http://localhost:8080/api/units/1"
+            }
+          }
+        },
+        {
+          "name": "POST create (units)",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "http://localhost:8080/api/units"
+            },
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"property\": {\n    \"propertyId\": 1\n  },\n  \"unitNumber\": \"C-301\",\n  \"floor\": 3,\n  \"bedrooms\": 2,\n  \"monthlyRent\": 27000\n}"
+            }
+          }
+        },
+        {
+          "name": "PUT update (units)",
+          "request": {
+            "method": "PUT",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "http://localhost:8080/api/units/1"
+            },
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"property\": {\n    \"propertyId\": 1\n  },\n  \"unitNumber\": \"C-301\",\n  \"floor\": 3,\n  \"bedrooms\": 2,\n  \"monthlyRent\": 27000\n}"
+            }
+          }
+        },
+        {
+          "name": "DELETE (units)",
+          "request": {
+            "method": "DELETE",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "http://localhost:8080/api/units/1"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "tenants",
+      "item": [
+        {
+          "name": "GET all tenants",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "http://localhost:8080/api/tenants"
+            }
+          }
+        },
+        {
+          "name": "GET tenants by id",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "http://localhost:8080/api/tenants/1"
+            }
+          }
+        },
+        {
+          "name": "POST create (tenants)",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "http://localhost:8080/api/tenants"
+            },
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"tenantCode\": \"TN-100\",\n  \"fullName\": \"Test Tenant\",\n  \"phone\": \"9000000001\",\n  \"email\": \"test@example.com\",\n  \"currentAddress\": \"10 Test Street\"\n}"
+            }
+          }
+        },
+        {
+          "name": "PUT update (tenants)",
+          "request": {
+            "method": "PUT",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "http://localhost:8080/api/tenants/1"
+            },
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"tenantCode\": \"TN-100\",\n  \"fullName\": \"Test Tenant\",\n  \"phone\": \"9000000001\",\n  \"email\": \"test@example.com\",\n  \"currentAddress\": \"10 Test Street\"\n}"
+            }
+          }
+        },
+        {
+          "name": "DELETE (tenants)",
+          "request": {
+            "method": "DELETE",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "http://localhost:8080/api/tenants/1"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "leases",
+      "item": [
+        {
+          "name": "GET all leases",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "http://localhost:8080/api/leases"
+            }
+          }
+        },
+        {
+          "name": "GET leases by id",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "http://localhost:8080/api/leases/1"
+            }
+          }
+        },
+        {
+          "name": "POST create (leases)",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "http://localhost:8080/api/leases"
+            },
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"leaseNumber\": \"L-TEST-1\",\n  \"unit\": {\n    \"unitId\": 2\n  },\n  \"tenant\": {\n    \"tenantId\": 3\n  },\n  \"startDate\": \"2027-01-01\",\n  \"endDate\": \"2027-12-31\",\n  \"monthlyRent\": 18000,\n  \"depositAmount\": 36000\n}"
+            }
+          }
+        },
+        {
+          "name": "PUT update (leases)",
+          "request": {
+            "method": "PUT",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "http://localhost:8080/api/leases/1"
+            },
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"leaseNumber\": \"L-TEST-1\",\n  \"unit\": {\n    \"unitId\": 2\n  },\n  \"tenant\": {\n    \"tenantId\": 3\n  },\n  \"startDate\": \"2027-01-01\",\n  \"endDate\": \"2027-12-31\",\n  \"monthlyRent\": 18000,\n  \"depositAmount\": 36000\n}"
+            }
+          }
+        },
+        {
+          "name": "DELETE (leases) - cancels lease",
+          "request": {
+            "method": "DELETE",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "http://localhost:8080/api/leases/1"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "maintenance-requests",
+      "item": [
+        {
+          "name": "GET all maintenance-requests",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "http://localhost:8080/api/maintenance-requests"
+            }
+          }
+        },
+        {
+          "name": "GET maintenance-requests by id",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "http://localhost:8080/api/maintenance-requests/1"
+            }
+          }
+        },
+        {
+          "name": "POST create (maintenance-requests)",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "http://localhost:8080/api/maintenance-requests"
+            },
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"unit\": {\n    \"unitId\": 1\n  },\n  \"tenant\": {\n    \"tenantId\": 1\n  },\n  \"issueCategory\": \"Plumbing\",\n  \"description\": \"Test request\",\n  \"priority\": \"Low\"\n}"
+            }
+          }
+        },
+        {
+          "name": "PUT update (maintenance-requests)",
+          "request": {
+            "method": "PUT",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "http://localhost:8080/api/maintenance-requests/1"
+            },
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"unit\": {\n    \"unitId\": 1\n  },\n  \"tenant\": {\n    \"tenantId\": 1\n  },\n  \"issueCategory\": \"Plumbing\",\n  \"description\": \"Test request\",\n  \"priority\": \"Low\"\n}"
+            }
+          }
+        },
+        {
+          "name": "DELETE (maintenance-requests)",
+          "request": {
+            "method": "DELETE",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "http://localhost:8080/api/maintenance-requests/1"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "dashboard",
+      "item": [
+        {
+          "name": "GET dashboard summary",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "http://localhost:8080/api/dashboard"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}
