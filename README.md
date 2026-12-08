@@ -1,3 +1,5 @@
+Group project - Team members: [P L LAHARI], [PUSHPITHA PENTAPATI], [SHREEYA DC], [ROSHNI M]. Uploaded by Pushpitha Pentapati.
+
 # Property Administration System
 
 Angular 18 + Spring Boot 3 (Java 17) + MySQL 8. Manages properties, rental units, tenants, leases and maintenance requests.
